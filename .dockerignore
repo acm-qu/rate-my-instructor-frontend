@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.vscode/
+.tanstack/
+.pnpm-store/
+.netlify/
+netlify.toml
+.DS_Store/
+LICENSE
+README.md

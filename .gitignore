@@ -1,4 +1,7 @@
 node_modules
+.pnpm-store
+.vscode
+frontend
 .DS_Store
 dist
 dist-ssr
